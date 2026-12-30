@@ -42,6 +42,7 @@ function openMobileMenu(){
   mobileMenuOpen=true;
   document.querySelector(".sidebar").classList.add("open");
   document.getElementById("sidebarOverlay").classList.add("show");
+  document.getElementById("sidebarOverlay").setAttribute("aria-hidden","false");
   document.getElementById("mobileMenu").setAttribute("aria-expanded","true");
   document.getElementById("mobileMenu").setAttribute("aria-label","Đóng menu");
   document.body.classList.add("menu-open");
@@ -52,13 +53,14 @@ function closeMobileMenu(useHistory=true){
   mobileMenuOpen=false;
   document.querySelector(".sidebar").classList.remove("open");
   document.getElementById("sidebarOverlay").classList.remove("show");
+  document.getElementById("sidebarOverlay").setAttribute("aria-hidden","true");
   document.getElementById("mobileMenu").setAttribute("aria-expanded","false");
   document.getElementById("mobileMenu").setAttribute("aria-label","Mở menu");
   document.body.classList.remove("menu-open");
   if(useHistory && history.state && history.state.tnttMobileMenu) history.back();
 }
 document.getElementById("mobileMenu").onclick=()=>mobileMenuOpen?closeMobileMenu():openMobileMenu();
-document.getElementById("sidebarOverlay").onclick=()=>closeMobileMenu();
+document.getElementById("sidebarOverlay").addEventListener("click",()=>closeMobileMenu());
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMobileMenu()});
 window.addEventListener("popstate",()=>{if(mobileMenuOpen)closeMobileMenu(false)});
 document.getElementById("roleSelect").onchange=e=>{role=e.target.value;page="dashboard";closeMobileMenu();render()};
