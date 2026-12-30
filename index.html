@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#641d2d" />
+  <meta name="description" content="Ứng dụng quản lý điểm danh TNTT Thượng Thụy" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>TNTT Thượng Thụy</title>
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo-placeholder">DS</div>
+        <div><strong>TNTT Thượng Thụy</strong><small>Xứ đoàn Đaminh Saviô</small></div>
+      </div>
+      <div class="side-label" data-i18n="workspace">KHÔNG GIAN LÀM VIỆC</div>
+      <nav id="nav"></nav>
+      <div class="sidebar-bottom">
+        <div class="user-chip"><div class="avatar">QT</div><div><strong id="userName">Quản trị viên</strong><small id="userRole">Quản trị viên</small></div></div>
+        <button class="text-button" id="resetDemo">Đặt lại dữ liệu demo</button>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Mở menu">☰</button>
+        <div><div class="eyebrow" data-i18n="workspace">KHÔNG GIAN LÀM VIỆC</div><h1 id="pageTitle">Tổng quan</h1></div>
+        <div class="top-actions">
+          <span class="sync-pill"><i></i><span data-i18n="localSaved">Đã lưu trên thiết bị</span></span>
+          <select id="roleSelect" aria-label="Chọn vai trò demo"><option value="admin">Quản trị viên</option><option value="glv">Giáo lý viên</option><option value="parent">Phụ huynh</option></select>
+          <button class="lang-button" id="langToggle">EN</button>
+        </div>
+      </header>
+      <section id="content" class="content"></section>
+      <footer>© TNTT Thượng Thụy <span>•</span> Bản thử nghiệm giao diện</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+  </script>
+</body>
+</html>

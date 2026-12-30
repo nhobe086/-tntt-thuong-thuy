@@ -1,0 +1,9 @@
+{
+  "name": "TNTT Thượng Thụy",
+  "short_name": "TNTT Thượng Thụy",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f3eb",
+  "theme_color": "#641d2d",
+  "description": "Ứng dụng quản lý điểm danh Xứ đoàn Đaminh Saviô"
+}
