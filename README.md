@@ -30,3 +30,11 @@ Prototype này **không có backend, đăng nhập thật, phân quyền bảo m
 3. Tạo schema năm học, lớp, học viên, phân công GLV, phụ huynh-liên kết, buổi học, điểm danh, yêu cầu cập nhật và audit log.
 4. Hoàn thiện form thêm/sửa học viên, phân lớp, tạo năm học, khóa năm học và nhập/xuất Excel.
 5. Kiểm thử phân quyền kỹ lưỡng trước khi đưa dữ liệu trẻ em lên hệ thống.
+
+## Bản cập nhật giao diện điểm danh GLV (v4)
+- Chọn lớp và ngày học; ngày được chọn phải là Chủ nhật.
+- Thống kê nhanh số Có mặt, Đi muộn, Vắng có phép, Vắng không phép và Chưa chọn.
+- Tìm học viên theo họ tên, tên Thánh hoặc giáo họ.
+- Bốn nút trạng thái lớn, lưu tự động trên trình duyệt.
+- Có ghi chú/lý do riêng cho từng học viên và ghi chú chung buổi học.
+- Dữ liệu vẫn chỉ lưu cục bộ trên thiết bị; chưa có tài khoản thật hoặc đồng bộ máy chủ giữa nhiều GLV.
